@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Ilustrasi arsitektural kawasan Perumahan Taman Flamboyan Indah RW 014">
+  <rect width="800" height="560" fill="#F2F7F4" />
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#E1ECE5" stroke-width="1">
+    <line x1="0" y1="112" x2="800" y2="112" />
+    <line x1="0" y1="224" x2="800" y2="224" />
+    <line x1="0" y1="336" x2="800" y2="336" />
+    <line x1="0" y1="448" x2="800" y2="448" />
+    <line x1="160" y1="0" x2="160" y2="560" />
+    <line x1="320" y1="0" x2="320" y2="560" />
+    <line x1="480" y1="0" x2="480" y2="560" />
+    <line x1="640" y1="0" x2="640" y2="560" />
+  </g>
+
+  <!-- Soft horizon band -->
+  <rect x="0" y="388" width="800" height="172" fill="#E6F1EA" />
+  <line x1="0" y1="388" x2="800" y2="388" stroke="#C5DACD" stroke-width="1.5" />
+
+  <!-- Distant neighborhood silhouettes -->
+  <g fill="#DCEAE1" stroke="#BFD6C7" stroke-width="1.2">
+    <path d="M56 388 V292 L120 256 L184 292 V388 Z" />
+    <path d="M612 388 V302 L678 268 L744 302 V388 Z" />
+  </g>
+
+  <!-- Neighborhood pavilion / Balai Warga RW 014 centerpiece -->
+  <g>
+    <!-- Base platform -->
+    <rect x="196" y="370" width="408" height="18" fill="#176B45" />
+    <rect x="212" y="256" width="376" height="114" fill="#FFFFFF" stroke="#176B45" stroke-width="1.75" />
+
+    <!-- Modern tropical pitched roof -->
+    <polygon points="172,262 400,174 628,262" fill="#104D34" />
+    <polygon points="190,262 400,184 610,262" fill="#176B45" />
+    <line x1="172" y1="262" x2="628" y2="262" stroke="#104D34" stroke-width="3" />
+
+    <!-- Roof fascia ridge line -->
+    <line x1="400" y1="174" x2="400" y2="152" stroke="#104D34" stroke-width="2" />
+    <circle cx="400" cy="148" r="4" fill="#176B45" />
+
+    <!-- Architectural columns -->
+    <rect x="236" y="262" width="14" height="108" fill="#EAF5EE" stroke="#176B45" stroke-width="1.2" />
+    <rect x="328" y="262" width="14" height="108" fill="#EAF5EE" stroke="#176B45" stroke-width="1.2" />
+    <rect x="458" y="262" width="14" height="108" fill="#EAF5EE" stroke="#176B45" stroke-width="1.2" />
+    <rect x="550" y="262" width="14" height="108" fill="#EAF5EE" stroke="#176B45" stroke-width="1.2" />
+
+    <!-- Center entrance portal -->
+    <rect x="364" y="294" width="72" height="76" fill="#EAF5EE" stroke="#176B45" stroke-width="1.5" />
+    <line x1="400" y1="294" x2="400" y2="370" stroke="#176B45" stroke-width="1.2" />
+
+    <!-- Side windows -->
+    <rect x="266" y="294" width="46" height="44" fill="#F7FAF8" stroke="#176B45" stroke-width="1.2" />
+    <line x1="289" y1="294" x2="289" y2="338" stroke="#176B45" stroke-width="1" />
+    <rect x="488" y="294" width="46" height="44" fill="#F7FAF8" stroke="#176B45" stroke-width="1.2" />
+    <line x1="511" y1="294" x2="511" y2="338" stroke="#176B45" stroke-width="1" />
+
+    <!-- Subtle signage band -->
+    <rect x="320" y="268" width="160" height="18" rx="2" fill="#104D34" />
+    <text x="400" y="280.5" text-anchor="middle" fill="#FFFFFF" font-family="DM Sans, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.8">
+      BALAI WARGA RW 014
+    </text>
+  </g>
+
+  <!-- Stylized Flamboyan / canopy trees (clean geometric forms) -->
+  <g>
+    <!-- Left tree -->
+    <line x1="126" y1="388" x2="126" y2="286" stroke="#104D34" stroke-width="3" />
+    <line x1="126" y1="322" x2="104" y2="296" stroke="#104D34" stroke-width="2" />
+    <line x1="126" y1="314" x2="148" y2="292" stroke="#104D34" stroke-width="2" />
+    <circle cx="126" cy="264" r="38" fill="#176B45" fill-opacity="0.18" stroke="#176B45" stroke-width="1.5" />
+    <circle cx="96" cy="284" r="24" fill="#176B45" fill-opacity="0.14" stroke="#176B45" stroke-width="1.2" />
+    <circle cx="154" cy="282" r="22" fill="#176B45" fill-opacity="0.14" stroke="#176B45" stroke-width="1.2" />
+
+    <!-- Right tree -->
+    <line x1="674" y1="388" x2="674" y2="292" stroke="#104D34" stroke-width="3" />
+    <line x1="674" y1="326" x2="652" y2="302" stroke="#104D34" stroke-width="2" />
+    <line x1="674" y1="318" x2="696" y2="298" stroke="#104D34" stroke-width="2" />
+    <circle cx="674" cy="272" r="36" fill="#176B45" fill-opacity="0.18" stroke="#176B45" stroke-width="1.5" />
+    <circle cx="646" cy="292" r="22" fill="#176B45" fill-opacity="0.14" stroke="#176B45" stroke-width="1.2" />
+    <circle cx="702" cy="290" r="22" fill="#176B45" fill-opacity="0.14" stroke="#176B45" stroke-width="1.2" />
+  </g>
+
+  <!-- Pathway leading to community hall -->
+  <polygon points="364,388 436,388 476,560 324,560" fill="#FFFFFF" stroke="#C5DACD" stroke-width="1.5" />
+  <line x1="400" y1="398" x2="400" y2="548" stroke="#DCEAE1" stroke-width="1.5" stroke-dasharray="6 8" />
+
+  <!-- Corner coordinate caption (editorial civic drawing touch) -->
+  <g fill="#4F6B5B" font-family="DM Sans, Arial, sans-serif" font-size="11" letter-spacing="1.2">
+    <text x="36" y="46" font-weight="600">TAMAN FLAMBOYAN INDAH</text>
+    <text x="36" y="64" fill="#68766E" font-size="10">RW 014 · RT 025 &amp; RT 026 · DESA BUNI BAKTI</text>
+  </g>
+</svg>
