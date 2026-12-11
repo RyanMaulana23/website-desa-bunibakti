@@ -42,6 +42,26 @@ const GALLERY_ITEMS = [
       'Pembersihan saluran air dan dedaunan di sekitar rumah warga guna memperlancar aliran drainase dan mencegah genangan.',
     focalPoint: 'center 38%',
   },
+  {
+    id: 'kerja-bakti-bersama-1',
+    src: '/assets/kegiatan/kerja-bakti-bersama-1.jpg',
+    orientation: 'portrait',
+    category: 'Gotong Royong',
+    title: 'Kebersamaan Pengurus & Warga Saat Kerja Bakti',
+    description:
+      'Dokumentasi kebersamaan pengurus dan warga RW 014 Desa Buni Bakti di sela kegiatan kerja bakti lingkungan.',
+    focalPoint: 'center 48%',
+  },
+  {
+    id: 'kerja-bakti-bersama-2',
+    src: '/assets/kegiatan/kerja-bakti-bersama-2.jpg',
+    orientation: 'portrait',
+    category: 'Gotong Royong',
+    title: 'Gotong Royong Pembersihan Jalan Lingkungan',
+    description:
+      'Partisipasi aktif warga bersama pengurus membersihkan bahu jalan dan area sekitar pemukiman RW 014.',
+    focalPoint: 'center 50%',
+  },
 ];
 
 export default function Activities({ profile }) {
