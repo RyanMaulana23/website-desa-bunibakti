@@ -9,6 +9,9 @@ Portal ini terhubung langsung ke dua Google Sheets tanpa menggunakan Google Apps
 - **Tautan:** `https://docs.google.com/spreadsheets/d/1PN9RRiWoIdaKZkUhCv7NJKgs8ABoH2yugUZ-2BoLzpI/edit?hl=id&gid=0#gid=0`
 - **Akses:** Biarkan **Restricted (Private)** di pengaturan berbagi Google Sheets agar hanya akun pengurus RW 014 yang diizinkan yang dapat membukanya.
 - **Tampilan di Website:** Dicantumkan sebagai tautan **Buka Spreadsheet Data Warga** pada kartu **Data Warga** (`src/components/Services.jsx`). Website tidak pernah membaca atau menampilkan isi data pribadi warga (NIK, No. KK, alamat rumah, nomor telepon) ke halaman publik.
+- **Rekapitulasi Statistik Penduduk (Non-Pribadi):** Website mengindeks ringkasan jumlah penduduk berdasarkan kategori usia & jenis kelamin (`L` dan `P`) pada rentang `U3:AJ5` (`DATA JUMLAH BAYI` di `U:W`, `DATA JUMLAH LANSIA` di `X:Z`, `DATA JUMLAH REMAJA` di `AA:AC`, `DATA JUMLAH DEWASA` di `AD:AF`, serta `JUMLAH TOTAL PENDUDUK` di `AG+`). Untuk sinkronisasi realtime otomatis sembari menjaga sheet utama tetap **Restricted (Private)**, Anda dapat:
+  1. Memasang **Google Apps Script** (Web App) yang hanya mengembalikan angka agregat `U5:AG5` lalu mengisi URL `/exec`-nya di `VITE_GAS_API_URL` pada `.env`, **atau**
+  2. Membuat 1 spreadsheet publik terpisah dengan formula `=IMPORTRANGE("https://docs.google.com/spreadsheets/d/1PN9RRiWoIdaKZkUhCv7NJKgs8ABoH2yugUZ-2BoLzpI/edit", "'data warga'!U3:AJ5")` lalu mengisi ID spreadsheet tersebut ke `VITE_DEMOGRAPHICS_SHEET_ID` di `.env`.
 
 ---
 

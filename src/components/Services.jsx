@@ -4,9 +4,21 @@ import {
   ExternalLink,
   Landmark,
   Lock,
-  Users,
 } from 'lucide-react';
 import { API_CONFIG } from '../services/api';
+
+const RT_LOGOS = [
+  {
+    src: '/assets/logo-rt025.png',
+    alt: 'Logo RT 025 RW 014 Taman Flamboyan Indah',
+    title: 'RT 025 / RW 014',
+  },
+  {
+    src: '/assets/logo-rt026.png',
+    alt: 'Logo RT 026 RW 014 Taman Flamboyan Indah',
+    title: 'RT 026 / RW 014',
+  },
+];
 
 export default function Services({ profile }) {
   return (
@@ -31,8 +43,19 @@ export default function Services({ profile }) {
           {/* 1. Data Warga (Spreadsheet Private Khusus Pengurus) */}
           <article className="service-item">
             <div>
-              <div className="service-item__icon" aria-hidden="true">
-                <Users size={20} strokeWidth={2} />
+              <div className="service-item__logos" role="group" aria-label="Logo RT 025 dan RT 026">
+                {RT_LOGOS.map((logo) => (
+                  <img
+                    key={logo.src}
+                    src={logo.src}
+                    alt={logo.alt}
+                    title={logo.title}
+                    className="service-item__logo"
+                    width={44}
+                    height={44}
+                    loading="lazy"
+                  />
+                ))}
               </div>
               <h3 className="service-item__title">Data Warga</h3>
               <p className="service-item__desc">

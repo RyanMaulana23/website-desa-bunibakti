@@ -88,7 +88,13 @@ let jsonpCounter = 0;
  * Membaca satu tab Google Sheets publik melalui Google Visualization JSONP.
  * Bekerja langsung di browser tanpa CORS error dan tanpa backend/Apps Script.
  */
-function fetchPublicGoogleSheetTab(spreadsheetId, sheetName, timeoutMs = DEFAULT_TIMEOUT_MS) {
+function fetchPublicGoogleSheetTab(spreadsheetId, sheetName, options = {}) {
+  const timeoutMs =
+    typeof options === 'number' ? options : (options.timeoutMs ?? DEFAULT_TIMEOUT_MS);
+  const range = typeof options === 'object' && options.range ? String(options.range).trim() : '';
+  const headers =
+    typeof options === 'object' && options.headers !== undefined ? options.headers : null;
+
   return new Promise((resolve, reject) => {
     if (typeof window === 'undefined' || typeof document === 'undefined') {
       reject(new SheetError('Lingkungan browser tidak tersedia.', 'ENV_ERROR'));
@@ -157,6 +163,14 @@ function fetchPublicGoogleSheetTab(spreadsheetId, sheetName, timeoutMs = DEFAULT
       tqx: `responseHandler:${callbackName}`,
       _t: String(Date.now()),
     });
+
+    if (range) {
+      params.set('range', range);
+    }
+
+    if (headers !== null) {
+      params.set('headers', String(headers));
+    }
 
     script.async = true;
     script.src = `https://docs.google.com/spreadsheets/d/${spreadsheetId}/gviz/tq?${params.toString()}`;

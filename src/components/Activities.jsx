@@ -1,5 +1,13 @@
 import { useEffect, useState } from 'react';
-import { ChevronLeft, ChevronRight, Maximize2, X } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Film, MapPin, Maximize2, Users, X } from 'lucide-react';
+
+const FEATURED_VIDEO = {
+  src: '/assets/kegiatan/kerja-bakti-gotong-royong.mp4',
+  category: 'Video Dokumentasi',
+  title: 'Gotong Royong Pembersihan Saluran Air & Bahu Jalan',
+  description:
+    'Cuplikan kegiatan kerja bakti warga RW 014 membersihkan saluran air di sekitar jembatan lingkungan serta membabat semak liar di sepanjang bahu jalan demi menjaga kebersihan dan kelancaran drainase.',
+};
 
 const GALLERY_ITEMS = [
   {
@@ -124,6 +132,49 @@ export default function Activities({ profile }) {
             menjaga kebersihan, kelancaran saluran air, dan kenyamanan lingkungan bersama.
           </p>
         </div>
+
+        {/* Video Dokumentasi Portrait (9:16) */}
+        <article className="activity-video-feature" aria-labelledby="activity-video-title">
+          <div className="activity-video-feature__media">
+            <video
+              className="activity-video-feature__player"
+              src={FEATURED_VIDEO.src}
+              autoPlay
+              loop
+              muted
+              controls
+              playsInline
+              preload="auto"
+              aria-label={FEATURED_VIDEO.title}
+            >
+              Browser Anda tidak mendukung pemutaran video HTML5.
+            </video>
+          </div>
+
+          <div className="activity-video-feature__body">
+            <span className="activity-video-feature__eyebrow">
+              <Film size={14} strokeWidth={2} aria-hidden="true" />
+              {FEATURED_VIDEO.category}
+            </span>
+            <h3 id="activity-video-title" className="activity-video-feature__title">
+              {FEATURED_VIDEO.title}
+            </h3>
+            <p className="activity-video-feature__desc">{FEATURED_VIDEO.description}</p>
+
+            <ul className="activity-video-feature__meta">
+              <li>
+                <MapPin size={15} strokeWidth={2} aria-hidden="true" />
+                <span>
+                  {profile.namaPerumahan}, RW {profile.rw} (RT {profile.rt})
+                </span>
+              </li>
+              <li>
+                <Users size={15} strokeWidth={2} aria-hidden="true" />
+                <span>Partisipasi pengurus &amp; warga lingkungan setempat</span>
+              </li>
+            </ul>
+          </div>
+        </article>
 
         {/* Grid 2x2 Seimbang: Baris 1 (Landscape 16:10) & Baris 2 (Portrait Lebar 4:3) */}
         <div className="activities-grid">
